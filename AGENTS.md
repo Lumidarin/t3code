@@ -1,3 +1,5 @@
+> **Fork Notice (`Lumidarin/t3code` / `no-telemetry`)**: Before syncing upstream, modifying telemetry, or building Windows installers in this repo, read [FORK_MAINTENANCE.md](FORK_MAINTENANCE.md) first.
+
 # T3 Code
 
 T3 Code is a minimal GUI for coding agents. A Node WebSocket server wraps provider CLIs and agents (Codex, Claude Code, Cursor, Grok, OpenCode, Antigravity, Kiro, Pi, Muse Code, fx) and serves web, desktop, and mobile clients.
